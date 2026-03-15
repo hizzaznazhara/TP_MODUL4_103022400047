@@ -7,5 +7,11 @@
 
         Console.WriteLine("Kode Pos Batununggal: " + kp.getKodePos("Batununggal"));
         Console.WriteLine("Kode Pos Kujangsari: " + kp.getKodePos("Kujangsari"));
+
+        DoorMachine door = new DoorMachine();
+
+        door.BukaPintu();
+        door.KunciPintu();
     }
 }
+
